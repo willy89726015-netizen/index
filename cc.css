@@ -1,0 +1,15 @@
+#btn:hover{
+    border-radius: 20px;
+    border: 30px;
+    cursor: pointer;
+    background-color: blueviolet;
+    color: black;
+}
+#wd{
+    color: black;
+    text-decoration: line-through;
+    font-style: italic;
+}
+#bn:hover{
+    color:#34dbeb
+}
